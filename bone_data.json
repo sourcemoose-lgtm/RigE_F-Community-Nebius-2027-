@@ -1,0 +1,412 @@
+[
+    {
+        "armature": "Armature",
+        "name": "Bone",
+        "length": 0.9404531121253967
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.001",
+        "length": 1.255038857460022
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.002",
+        "length": 1.7376234531402588
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.003",
+        "length": 1.2806950807571411
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.004",
+        "length": 1.5498204231262207
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.005",
+        "length": 1.6496455669403076
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.010",
+        "length": 0.7219008207321167
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.011",
+        "length": 0.8646746277809143
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.006",
+        "length": 1.8702951669692993
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.007",
+        "length": 1.9508038759231567
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.008",
+        "length": 1.378487467765808
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.009",
+        "length": 1.1508433818817139
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.012",
+        "length": 0.7847664952278137
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.013",
+        "length": 1.479400634765625
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.014",
+        "length": 1.5505437850952148
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.015",
+        "length": 0.6163738965988159
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.016",
+        "length": 0.8212417960166931
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.017",
+        "length": 1.268335223197937
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.018",
+        "length": 1.601174235343933
+    },
+    {
+        "armature": "Armature",
+        "name": "Bone.019",
+        "length": 0.7307214736938477
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone",
+        "length": 1.0
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.007",
+        "length": 1.5798603296279907
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.008",
+        "length": 1.8571735620498657
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.009",
+        "length": 1.6220771074295044
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.010",
+        "length": 2.0934524536132812
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.011",
+        "length": 1.7611396312713623
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.060",
+        "length": 0.6334601044654846
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.061",
+        "length": 1.2669036388397217
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.001",
+        "length": 1.8361427783966064
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.002",
+        "length": 2.219691038131714
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.003",
+        "length": 1.8491616249084473
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.005",
+        "length": 1.3102699518203735
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.004",
+        "length": 1.8491616249084473
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.006",
+        "length": 1.3102699518203735
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.012",
+        "length": 0.7726700901985168
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.016",
+        "length": 1.6905258893966675
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.020",
+        "length": 1.778876781463623
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.024",
+        "length": 0.8325088620185852
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.013",
+        "length": 0.7726700901985168
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.017",
+        "length": 1.6905258893966675
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.021",
+        "length": 1.778876781463623
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.025",
+        "length": 0.8325088620185852
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.014",
+        "length": 0.7726700901985168
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.018",
+        "length": 1.6905258893966675
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.022",
+        "length": 1.778876781463623
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.026",
+        "length": 0.8325088620185852
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.015",
+        "length": 0.7726700901985168
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.019",
+        "length": 1.6905258893966675
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.023",
+        "length": 1.778876781463623
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.027",
+        "length": 0.8325088620185852
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.028",
+        "length": 0.9332404136657715
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.036",
+        "length": 1.1679904460906982
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.044",
+        "length": 2.0411174297332764
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.052",
+        "length": 0.9266753792762756
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.029",
+        "length": 0.9332404136657715
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.037",
+        "length": 1.1679904460906982
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.045",
+        "length": 2.0411174297332764
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.053",
+        "length": 0.9266753792762756
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.030",
+        "length": 0.9332404136657715
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.038",
+        "length": 1.1679904460906982
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.046",
+        "length": 2.0411174297332764
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.054",
+        "length": 0.9266753792762756
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.031",
+        "length": 0.9332404136657715
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.039",
+        "length": 1.1679904460906982
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.047",
+        "length": 2.0411174297332764
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.055",
+        "length": 0.9266753792762756
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.032",
+        "length": 0.9332404136657715
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.040",
+        "length": 1.1679904460906982
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.048",
+        "length": 2.0411174297332764
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.056",
+        "length": 0.9266753792762756
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.033",
+        "length": 0.9332404136657715
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.041",
+        "length": 1.1679904460906982
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.049",
+        "length": 2.0411174297332764
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.057",
+        "length": 0.9266753792762756
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.034",
+        "length": 0.9332404136657715
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.042",
+        "length": 1.1679904460906982
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.050",
+        "length": 2.0411174297332764
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.058",
+        "length": 0.9266753792762756
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.035",
+        "length": 0.9332404136657715
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.043",
+        "length": 1.1679904460906982
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.051",
+        "length": 2.0411174297332764
+    },
+    {
+        "armature": "Armature.002",
+        "name": "Bone.059",
+        "length": 0.9266753792762756
+    }
+]

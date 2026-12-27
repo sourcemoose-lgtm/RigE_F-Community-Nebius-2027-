@@ -1,0 +1,11 @@
+RigE_F — Community Edition (Pre-Alpha v0.05)
+Copyright 2026 SOURCEMOOSE THE IMPOSSIBLE DEPARTMENT LTD.
+
+TRADEMARKS & BRANDING
+This repository does not grant permission to use any registered or unregistered trademarks, trade names, or branding belonging to SOURCE MOOSE LTD, SOURCEMOOSE THE IMPOSSIBLE DEPARTMENT LTD, OXYMOXIEMOOSE LTD, or Tragedy Bridge™.
+
+RECOMMENDED USAGE & ATTRIBUTION
+Users are advised to test this software only on their own original rigs/IP, or on assets they have explicit authorization from their employer or client to inspect. If used by freelancers or studio teams for evaluation, please credit SOURCEMOOSE THE IMPOSSIBLE DEPARTMENT LTD and disclose that SOURCE MOOSE LTD / SOURCEMOOSE THE IMPOSSIBLE DEPARTMENT LTD experimental technology was used.
+
+DISCLAIMER OF LIABILITY
+SOURCE MOOSE LTD, SOURCEMOOSE THE IMPOSSIBLE DEPARTMENT LTD, and OXYMOXIEMOOSE LTD accept no responsibility or liability for any rig corruption, data loss, file damage, software download issues, or errors in diagnostic suggestions. The user is solely responsible for backing up their files and verifying any rig modifications made while using RigE_F.

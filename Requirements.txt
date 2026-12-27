@@ -1,0 +1,7 @@
+REQUIREMENTS 
+
+pyvista==0.49.3
+bpy
+openai
+
+python -m pip install -r requirements.txt
